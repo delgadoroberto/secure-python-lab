@@ -229,3 +229,9 @@ This project demonstrates practical skills in:
 - Secret management
 - Vulnerability detection
 - Container security
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
